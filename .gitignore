@@ -1,2 +1,4 @@
 TrainingImage/
 TrainingImageLabel/
+config.bat
+node_modules
